@@ -4,7 +4,7 @@
 
 I’m working on a practical problem: when several coding agents share a project, how do you tell what changed, what passed review, and what still needs your judgment?
 
-[KNOBLER website](https://knobler.cloud) · [Public source snapshot](https://github.com/danielhanuka/KNOBLER)
+[KNOBLER website](https://knobler.cloud) · [X / @LionsOfZion_ORG](https://x.com/LionsOfZion_ORG) · [Public source snapshot](https://github.com/danielhanuka/KNOBLER)
 
 ## What I’m building
 
